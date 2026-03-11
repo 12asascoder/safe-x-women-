@@ -1,0 +1,873 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0163FB8CD2E2381346DA990A /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB4A2D6781BBD54A514B33A /* NetworkManager.swift */; };
+		06F467BF27A586F903899D62 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC9E2645E4B6B08B5FE552B /* Extensions.swift */; };
+		119572D0703767D20D2E2B4D /* SafetyPredictionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD19443A143F5DCB4D450F2 /* SafetyPredictionService.swift */; };
+		1452BE35B911E5B28E0D8220 /* SOSButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67F03A1375E6028F24B979E /* SOSButton.swift */; };
+		1496B04E55CE66B01D86D974 /* AEGISWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D15CE29794905C17DE5C294 /* AEGISWidget.swift */; };
+		1867DF413B08F47842975315 /* SafetyScoreCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DB9338E4B7BE66FB94DC57 /* SafetyScoreCard.swift */; };
+		2121B15257676860D8AC3112 /* QuickActionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CA5567E9F001463AC7A4E38 /* QuickActionCard.swift */; };
+		232A159B5DF8A27657640D75 /* AEGISWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		23479418AC48D66391D4AC14 /* RouteDeviationMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA2D21FBAF9F602C41F63C8 /* RouteDeviationMonitor.swift */; };
+		270A80425B5D246DAC76F820 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B487E6C8BFEF0F18C780D9B1 /* Constants.swift */; };
+		2FBDC2985B95F573FAA8D50B /* DistressDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 035CD6EB9FA8F426D7063036 /* DistressDetectionService.swift */; };
+		2FFA586FD39FE5DE5CE83B99 /* MapAnnotations.swift in Sources */ = {isa = PBXBuildFile; fileRef = D452516D1DD44E52BB8C37EF /* MapAnnotations.swift */; };
+		37B60F394C67C0339350DD4B /* CustomAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E09260A9C68DE6C4FD6EDAB /* CustomAlertView.swift */; };
+		3D6466A3738A1255460A60A6 /* OfflineRiskZonesCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 236464BE185BCB52B300F45B /* OfflineRiskZonesCache.swift */; };
+		3DEACCB29777F3ED4BCE993B /* ReportingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22AFE16E224DB7CB50802B4A /* ReportingService.swift */; };
+		3F205B837C5C12C4E127D237 /* TripSharingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8DF22C1C17FD27BBD49663A /* TripSharingView.swift */; };
+		4DEFCF505C026BD74DEED983 /* AutonomousEmergencyWorkflow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EB5FC0987D75FF9445437B7 /* AutonomousEmergencyWorkflow.swift */; };
+		4F43D1F6FBDE0C09840E6E54 /* EmergencyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557CFC6D5B0E151316CDA37A /* EmergencyService.swift */; };
+		4FEC8CD43C4823336459BAF0 /* PrivacyConsentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 774E03A2D88411E9700CBBA1 /* PrivacyConsentManager.swift */; };
+		536CC2F4DB6BB763FC42EA53 /* SafetyHeatmapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82CF631411C611EF2456702B /* SafetyHeatmapView.swift */; };
+		5663921A8C475341DB6401E0 /* SafetyMetricCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAC4C29561923CEA580747C3 /* SafetyMetricCard.swift */; };
+		5D7E19853D588D7B0FE36AF7 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A66E564568DD3B264E57551 /* SplashView.swift */; };
+		5F84F3BA5424DC5E6D0FEF35 /* ExternalAppIntegrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C028EE37B99DA681332A43 /* ExternalAppIntegrationService.swift */; };
+		6266E601803A4AEDB4002F5C /* EvidenceLockerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B324FE37078F31DAB47E1F /* EvidenceLockerView.swift */; };
+		72EA6FAE642DC672D9B5D410 /* AdaptiveETAManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC874042C38A5A85145F614 /* AdaptiveETAManager.swift */; };
+		8182A8E95769DC25E081A74D /* AnomalyDetectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 116B0654B586958DDA2A0B98 /* AnomalyDetectionEngine.swift */; };
+		8EA0CAA631A8DEF1FFFA5545 /* ActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5F2A7837DD4B88712F3B23 /* ActionButton.swift */; };
+		9608987B8CD6A70FDA94DF01 /* EncryptedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60475551E2AFDD3DE6074A0B /* EncryptedStorage.swift */; };
+		AF3E393B14EDBA037E1E0EE8 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A41F2D24258BAFB89C8A1F /* MainTabView.swift */; };
+		AF4A9F86E370D29406BE755C /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42441C37125DFF99963DF8E5 /* AuthViews.swift */; };
+		B4D0482B4898C3B4CE5117BA /* DistressAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49465CDFDC8C0D38D459A4CB /* DistressAlertView.swift */; };
+		B5B0CE4CE85D775EFA70EFA5 /* MapNavigationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD3B83E101CC6867973D4C0A /* MapNavigationService.swift */; };
+		BEF31CB540680DC1798206DD /* GuardianSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A04D886FDEBCBEBB875E91 /* GuardianSyncManager.swift */; };
+		C13AACF7A802B9E5EA36848B /* ReportingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51C230F231A0AA93D2AD3FCA /* ReportingView.swift */; };
+		C234E94FE3891FBB3F51A252 /* SafeNavigationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8E760FC612BFCEAA2162A70 /* SafeNavigationView.swift */; };
+		C545C593A8FCAA042FD46BA0 /* HomeDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AE26F72AD373F95CA88C4A6 /* HomeDashboardView.swift */; };
+		C73B85F62864466F0158C3A6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBD6F81C5967341EC3734D1 /* ContentView.swift */; };
+		C79F6899E87D54AA23A3F685 /* AEGISAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A18965F95799A9BD138123 /* AEGISAIApp.swift */; };
+		C7BB1195A26617C9F6157F08 /* RouteSafetyAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E685FFD4C503080C806999E6 /* RouteSafetyAnalyzer.swift */; };
+		CC4F7CA9FAB68134067E7F2C /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEDCA68AE0BD51CCE3205B27 /* LocationService.swift */; };
+		CD4367D09B4D74183FF27958 /* SafetyPredictionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0863DE6F7A56EAC3258D9A02 /* SafetyPredictionEngine.swift */; };
+		CE0F2BD0D08F4FF5120FC237 /* AIAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD78A2EC7A08537E1AA6729B /* AIAnalysisView.swift */; };
+		D18EA811AC457892125CDB67 /* ReportCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64213435FC1E60029350B861 /* ReportCard.swift */; };
+		D452FB29C05F74DDD4A507DE /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261277D16D36DAE7B90C41BE /* AuthenticationService.swift */; };
+		E6E7B9E656B18970EF745692 /* StatusRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B40DE3CC1263765AF672303 /* StatusRow.swift */; };
+		EE5E5DB6DEDE66C46F0192B9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D99AB325F1C4DCD0E1897A91 /* Theme.swift */; };
+		F21714EF6E02EFEB5361DC96 /* GuardianNetworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0E0D352BFE44EC8218B731 /* GuardianNetworkView.swift */; };
+		FB93547A42228BDE02635080 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52658B15FE30DAD584595FA5 /* ProfileView.swift */; };
+		FC2E8D3289D19E1888737463 /* VoiceGuardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A785AE7FC0158439681F9F5 /* VoiceGuardView.swift */; };
+		FD0D758F78D17C41267CDD75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B8254F085AA034C72DE0264 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		12E2880CA83AA358EB83D71F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96C3DB12CEF2299C5D238449 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C7B62F00EB0C05A45E0EE260;
+			remoteInfo = AEGISWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AB2EA5366A66CDC672FA57D3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				232A159B5DF8A27657640D75 /* AEGISWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00B324FE37078F31DAB47E1F /* EvidenceLockerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvidenceLockerView.swift; sourceTree = "<group>"; };
+		035CD6EB9FA8F426D7063036 /* DistressDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistressDetectionService.swift; sourceTree = "<group>"; };
+		0863DE6F7A56EAC3258D9A02 /* SafetyPredictionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyPredictionEngine.swift; sourceTree = "<group>"; };
+		0C85A7663213B04EDEEC4344 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0EB4A2D6781BBD54A514B33A /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		116B0654B586958DDA2A0B98 /* AnomalyDetectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnomalyDetectionEngine.swift; sourceTree = "<group>"; };
+		1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AEGISWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B40DE3CC1263765AF672303 /* StatusRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusRow.swift; sourceTree = "<group>"; };
+		1D15CE29794905C17DE5C294 /* AEGISWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AEGISWidget.swift; sourceTree = "<group>"; };
+		22AFE16E224DB7CB50802B4A /* ReportingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportingService.swift; sourceTree = "<group>"; };
+		236464BE185BCB52B300F45B /* OfflineRiskZonesCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineRiskZonesCache.swift; sourceTree = "<group>"; };
+		261277D16D36DAE7B90C41BE /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationService.swift; sourceTree = "<group>"; };
+		2A785AE7FC0158439681F9F5 /* VoiceGuardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceGuardView.swift; sourceTree = "<group>"; };
+		2B8254F085AA034C72DE0264 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		32A04D886FDEBCBEBB875E91 /* GuardianSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuardianSyncManager.swift; sourceTree = "<group>"; };
+		42441C37125DFF99963DF8E5 /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViews.swift; sourceTree = "<group>"; };
+		49465CDFDC8C0D38D459A4CB /* DistressAlertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistressAlertView.swift; sourceTree = "<group>"; };
+		4D5F2A7837DD4B88712F3B23 /* ActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButton.swift; sourceTree = "<group>"; };
+		51C230F231A0AA93D2AD3FCA /* ReportingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportingView.swift; sourceTree = "<group>"; };
+		52658B15FE30DAD584595FA5 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		557CFC6D5B0E151316CDA37A /* EmergencyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyService.swift; sourceTree = "<group>"; };
+		60475551E2AFDD3DE6074A0B /* EncryptedStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptedStorage.swift; sourceTree = "<group>"; };
+		64213435FC1E60029350B861 /* ReportCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportCard.swift; sourceTree = "<group>"; };
+		74A18965F95799A9BD138123 /* AEGISAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AEGISAIApp.swift; sourceTree = "<group>"; };
+		774E03A2D88411E9700CBBA1 /* PrivacyConsentManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyConsentManager.swift; sourceTree = "<group>"; };
+		77C028EE37B99DA681332A43 /* ExternalAppIntegrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalAppIntegrationService.swift; sourceTree = "<group>"; };
+		7A66E564568DD3B264E57551 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		7EB5FC0987D75FF9445437B7 /* AutonomousEmergencyWorkflow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutonomousEmergencyWorkflow.swift; sourceTree = "<group>"; };
+		82CF631411C611EF2456702B /* SafetyHeatmapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyHeatmapView.swift; sourceTree = "<group>"; };
+		8E09260A9C68DE6C4FD6EDAB /* CustomAlertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomAlertView.swift; sourceTree = "<group>"; };
+		9AE26F72AD373F95CA88C4A6 /* HomeDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeDashboardView.swift; sourceTree = "<group>"; };
+		9CA5567E9F001463AC7A4E38 /* QuickActionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionCard.swift; sourceTree = "<group>"; };
+		A3A41F2D24258BAFB89C8A1F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B487E6C8BFEF0F18C780D9B1 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		B8E760FC612BFCEAA2162A70 /* SafeNavigationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafeNavigationView.swift; sourceTree = "<group>"; };
+		BB0E0D352BFE44EC8218B731 /* GuardianNetworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuardianNetworkView.swift; sourceTree = "<group>"; };
+		BD3B83E101CC6867973D4C0A /* MapNavigationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapNavigationService.swift; sourceTree = "<group>"; };
+		CBC9E2645E4B6B08B5FE552B /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		CCBD6F81C5967341EC3734D1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CEDCA68AE0BD51CCE3205B27 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		D0DB9338E4B7BE66FB94DC57 /* SafetyScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyScoreCard.swift; sourceTree = "<group>"; };
+		D452516D1DD44E52BB8C37EF /* MapAnnotations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapAnnotations.swift; sourceTree = "<group>"; };
+		D99AB325F1C4DCD0E1897A91 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		DAC4C29561923CEA580747C3 /* SafetyMetricCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyMetricCard.swift; sourceTree = "<group>"; };
+		DBA2D21FBAF9F602C41F63C8 /* RouteDeviationMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteDeviationMonitor.swift; sourceTree = "<group>"; };
+		DD78A2EC7A08537E1AA6729B /* AIAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAnalysisView.swift; sourceTree = "<group>"; };
+		E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AEGISAIApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E685FFD4C503080C806999E6 /* RouteSafetyAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteSafetyAnalyzer.swift; sourceTree = "<group>"; };
+		E8DF22C1C17FD27BBD49663A /* TripSharingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSharingView.swift; sourceTree = "<group>"; };
+		EDC874042C38A5A85145F614 /* AdaptiveETAManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveETAManager.swift; sourceTree = "<group>"; };
+		F67F03A1375E6028F24B979E /* SOSButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOSButton.swift; sourceTree = "<group>"; };
+		FBD19443A143F5DCB4D450F2 /* SafetyPredictionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyPredictionService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		004C98A85E5ECC5368ADE468 /* Cards */ = {
+			isa = PBXGroup;
+			children = (
+				9CA5567E9F001463AC7A4E38 /* QuickActionCard.swift */,
+				64213435FC1E60029350B861 /* ReportCard.swift */,
+				DAC4C29561923CEA580747C3 /* SafetyMetricCard.swift */,
+				D0DB9338E4B7BE66FB94DC57 /* SafetyScoreCard.swift */,
+				1B40DE3CC1263765AF672303 /* StatusRow.swift */,
+			);
+			path = Cards;
+			sourceTree = "<group>";
+		};
+		05B91E4F8AC690CDF3CD66DF /* EvidenceLocker */ = {
+			isa = PBXGroup;
+			children = (
+				00B324FE37078F31DAB47E1F /* EvidenceLockerView.swift */,
+			);
+			path = EvidenceLocker;
+			sourceTree = "<group>";
+		};
+		13E233CC8D2F2A332E8EC802 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2B8254F085AA034C72DE0264 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		29164DA279D8CA560138C8AE = {
+			isa = PBXGroup;
+			children = (
+				317F8610B9E902448B6A6169 /* AEGISWidget */,
+				BE07FDC2A9C8820D7F4526FA /* Sources */,
+				A2F78C2A47545F458FE0FF56 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		317F8610B9E902448B6A6169 /* AEGISWidget */ = {
+			isa = PBXGroup;
+			children = (
+				1D15CE29794905C17DE5C294 /* AEGISWidget.swift */,
+				0C85A7663213B04EDEEC4344 /* Info.plist */,
+			);
+			path = AEGISWidget;
+			sourceTree = "<group>";
+		};
+		31DE3E5ABBDA096B15158F53 /* SafetyHeatmap */ = {
+			isa = PBXGroup;
+			children = (
+				82CF631411C611EF2456702B /* SafetyHeatmapView.swift */,
+			);
+			path = SafetyHeatmap;
+			sourceTree = "<group>";
+		};
+		34EE8D8DFCC40B3CB8EF24B8 /* HomeDashboard */ = {
+			isa = PBXGroup;
+			children = (
+				9AE26F72AD373F95CA88C4A6 /* HomeDashboardView.swift */,
+			);
+			path = HomeDashboard;
+			sourceTree = "<group>";
+		};
+		38965D88C31BBB6E845B5E41 /* TripSharing */ = {
+			isa = PBXGroup;
+			children = (
+				E8DF22C1C17FD27BBD49663A /* TripSharingView.swift */,
+			);
+			path = TripSharing;
+			sourceTree = "<group>";
+		};
+		4234AE863E05B7C306385015 /* ReportingSystem */ = {
+			isa = PBXGroup;
+			children = (
+				51C230F231A0AA93D2AD3FCA /* ReportingView.swift */,
+			);
+			path = ReportingSystem;
+			sourceTree = "<group>";
+		};
+		4D4464607E13348F8D76AAFE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EDC874042C38A5A85145F614 /* AdaptiveETAManager.swift */,
+				116B0654B586958DDA2A0B98 /* AnomalyDetectionEngine.swift */,
+				261277D16D36DAE7B90C41BE /* AuthenticationService.swift */,
+				7EB5FC0987D75FF9445437B7 /* AutonomousEmergencyWorkflow.swift */,
+				035CD6EB9FA8F426D7063036 /* DistressDetectionService.swift */,
+				557CFC6D5B0E151316CDA37A /* EmergencyService.swift */,
+				77C028EE37B99DA681332A43 /* ExternalAppIntegrationService.swift */,
+				32A04D886FDEBCBEBB875E91 /* GuardianSyncManager.swift */,
+				CEDCA68AE0BD51CCE3205B27 /* LocationService.swift */,
+				BD3B83E101CC6867973D4C0A /* MapNavigationService.swift */,
+				236464BE185BCB52B300F45B /* OfflineRiskZonesCache.swift */,
+				774E03A2D88411E9700CBBA1 /* PrivacyConsentManager.swift */,
+				22AFE16E224DB7CB50802B4A /* ReportingService.swift */,
+				DBA2D21FBAF9F602C41F63C8 /* RouteDeviationMonitor.swift */,
+				E685FFD4C503080C806999E6 /* RouteSafetyAnalyzer.swift */,
+				FBD19443A143F5DCB4D450F2 /* SafetyPredictionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		5576F1A54E0D0931469E944B /* MapComponents */ = {
+			isa = PBXGroup;
+			children = (
+				D452516D1DD44E52BB8C37EF /* MapAnnotations.swift */,
+			);
+			path = MapComponents;
+			sourceTree = "<group>";
+		};
+		5CC9D48A39378E3E8E55F892 /* GuardianNetwork */ = {
+			isa = PBXGroup;
+			children = (
+				BB0E0D352BFE44EC8218B731 /* GuardianNetworkView.swift */,
+			);
+			path = GuardianNetwork;
+			sourceTree = "<group>";
+		};
+		63135593EAFFA63B5D333A52 /* AIModels */ = {
+			isa = PBXGroup;
+			children = (
+				0863DE6F7A56EAC3258D9A02 /* SafetyPredictionEngine.swift */,
+			);
+			path = AIModels;
+			sourceTree = "<group>";
+		};
+		6782E76BFABFFC233871FD06 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				74A18965F95799A9BD138123 /* AEGISAIApp.swift */,
+				CCBD6F81C5967341EC3734D1 /* ContentView.swift */,
+				A3A41F2D24258BAFB89C8A1F /* MainTabView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		72ED9397537390D58553A1F4 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				42441C37125DFF99963DF8E5 /* AuthViews.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		7A59592B761B43D8F2FE5E99 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				63135593EAFFA63B5D333A52 /* AIModels */,
+				A6F341E2AC642C236DA8A04B /* Networking */,
+				B92C5D9954EB6C58BB40EC2D /* Security */,
+				9571377C9B7305C01602B16E /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		8AA9E9F2FC57AAE0C8B405A1 /* Buttons */ = {
+			isa = PBXGroup;
+			children = (
+				4D5F2A7837DD4B88712F3B23 /* ActionButton.swift */,
+				F67F03A1375E6028F24B979E /* SOSButton.swift */,
+			);
+			path = Buttons;
+			sourceTree = "<group>";
+		};
+		9571377C9B7305C01602B16E /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B487E6C8BFEF0F18C780D9B1 /* Constants.swift */,
+				CBC9E2645E4B6B08B5FE552B /* Extensions.swift */,
+				D99AB325F1C4DCD0E1897A91 /* Theme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A2F78C2A47545F458FE0FF56 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */,
+				1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A6F341E2AC642C236DA8A04B /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				0EB4A2D6781BBD54A514B33A /* NetworkManager.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		ACCCED5833D1A8ACC7850D30 /* VoiceGuard */ = {
+			isa = PBXGroup;
+			children = (
+				2A785AE7FC0158439681F9F5 /* VoiceGuardView.swift */,
+			);
+			path = VoiceGuard;
+			sourceTree = "<group>";
+		};
+		AD782E23DF8E84BD638ECCFE /* SafeNavigation */ = {
+			isa = PBXGroup;
+			children = (
+				B8E760FC612BFCEAA2162A70 /* SafeNavigationView.swift */,
+			);
+			path = SafeNavigation;
+			sourceTree = "<group>";
+		};
+		B37FD0992DE53940423445D6 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				7A66E564568DD3B264E57551 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		B92C5D9954EB6C58BB40EC2D /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				60475551E2AFDD3DE6074A0B /* EncryptedStorage.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		BE07FDC2A9C8820D7F4526FA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6782E76BFABFFC233871FD06 /* App */,
+				DBD281A8BE066DF686114227 /* Components */,
+				7A59592B761B43D8F2FE5E99 /* Core */,
+				CE63319D6A65F68F1E901FF9 /* Features */,
+				13E233CC8D2F2A332E8EC802 /* Resources */,
+				4D4464607E13348F8D76AAFE /* Services */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		BED600227F3396C58915CF32 /* AIAnalysis */ = {
+			isa = PBXGroup;
+			children = (
+				DD78A2EC7A08537E1AA6729B /* AIAnalysisView.swift */,
+			);
+			path = AIAnalysis;
+			sourceTree = "<group>";
+		};
+		CE63319D6A65F68F1E901FF9 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				BED600227F3396C58915CF32 /* AIAnalysis */,
+				72ED9397537390D58553A1F4 /* Authentication */,
+				D97BF2CD1C8DB7788309C99D /* EmergencySystem */,
+				05B91E4F8AC690CDF3CD66DF /* EvidenceLocker */,
+				5CC9D48A39378E3E8E55F892 /* GuardianNetwork */,
+				34EE8D8DFCC40B3CB8EF24B8 /* HomeDashboard */,
+				D9EA8A8C41BD2F6A00F47CC2 /* Profile */,
+				4234AE863E05B7C306385015 /* ReportingSystem */,
+				AD782E23DF8E84BD638ECCFE /* SafeNavigation */,
+				31DE3E5ABBDA096B15158F53 /* SafetyHeatmap */,
+				B37FD0992DE53940423445D6 /* Splash */,
+				38965D88C31BBB6E845B5E41 /* TripSharing */,
+				ACCCED5833D1A8ACC7850D30 /* VoiceGuard */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D7FEE9DC502F5FFD13CC935B /* Alerts */ = {
+			isa = PBXGroup;
+			children = (
+				8E09260A9C68DE6C4FD6EDAB /* CustomAlertView.swift */,
+			);
+			path = Alerts;
+			sourceTree = "<group>";
+		};
+		D97BF2CD1C8DB7788309C99D /* EmergencySystem */ = {
+			isa = PBXGroup;
+			children = (
+				49465CDFDC8C0D38D459A4CB /* DistressAlertView.swift */,
+			);
+			path = EmergencySystem;
+			sourceTree = "<group>";
+		};
+		D9EA8A8C41BD2F6A00F47CC2 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				52658B15FE30DAD584595FA5 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		DBD281A8BE066DF686114227 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				D7FEE9DC502F5FFD13CC935B /* Alerts */,
+				8AA9E9F2FC57AAE0C8B405A1 /* Buttons */,
+				004C98A85E5ECC5368ADE468 /* Cards */,
+				5576F1A54E0D0931469E944B /* MapComponents */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		95249AFB495C59924E605D3B /* AEGISAIApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 319212E1BD4D2E6FB22792B3 /* Build configuration list for PBXNativeTarget "AEGISAIApp" */;
+			buildPhases = (
+				C33515F6C57AE9DFDDB20BD0 /* Sources */,
+				4DCC4FA074385EC134B29CEF /* Resources */,
+				AB2EA5366A66CDC672FA57D3 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9B5B6FACA69E63FB9F5F5A1B /* PBXTargetDependency */,
+			);
+			name = AEGISAIApp;
+			packageProductDependencies = (
+			);
+			productName = AEGISAIApp;
+			productReference = E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C7B62F00EB0C05A45E0EE260 /* AEGISWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2179E020F66FDB185A2E0E5C /* Build configuration list for PBXNativeTarget "AEGISWidgetExtension" */;
+			buildPhases = (
+				6F25B92A2043903729535EBA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AEGISWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = AEGISWidgetExtension;
+			productReference = 1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96C3DB12CEF2299C5D238449 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 178E3243C89F72A240499C01 /* Build configuration list for PBXProject "AEGISAIApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29164DA279D8CA560138C8AE;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				95249AFB495C59924E605D3B /* AEGISAIApp */,
+				C7B62F00EB0C05A45E0EE260 /* AEGISWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4DCC4FA074385EC134B29CEF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD0D758F78D17C41267CDD75 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6F25B92A2043903729535EBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1496B04E55CE66B01D86D974 /* AEGISWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C33515F6C57AE9DFDDB20BD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C79F6899E87D54AA23A3F685 /* AEGISAIApp.swift in Sources */,
+				CE0F2BD0D08F4FF5120FC237 /* AIAnalysisView.swift in Sources */,
+				8EA0CAA631A8DEF1FFFA5545 /* ActionButton.swift in Sources */,
+				72EA6FAE642DC672D9B5D410 /* AdaptiveETAManager.swift in Sources */,
+				8182A8E95769DC25E081A74D /* AnomalyDetectionEngine.swift in Sources */,
+				AF4A9F86E370D29406BE755C /* AuthViews.swift in Sources */,
+				D452FB29C05F74DDD4A507DE /* AuthenticationService.swift in Sources */,
+				4DEFCF505C026BD74DEED983 /* AutonomousEmergencyWorkflow.swift in Sources */,
+				270A80425B5D246DAC76F820 /* Constants.swift in Sources */,
+				C73B85F62864466F0158C3A6 /* ContentView.swift in Sources */,
+				37B60F394C67C0339350DD4B /* CustomAlertView.swift in Sources */,
+				B4D0482B4898C3B4CE5117BA /* DistressAlertView.swift in Sources */,
+				2FBDC2985B95F573FAA8D50B /* DistressDetectionService.swift in Sources */,
+				4F43D1F6FBDE0C09840E6E54 /* EmergencyService.swift in Sources */,
+				9608987B8CD6A70FDA94DF01 /* EncryptedStorage.swift in Sources */,
+				6266E601803A4AEDB4002F5C /* EvidenceLockerView.swift in Sources */,
+				06F467BF27A586F903899D62 /* Extensions.swift in Sources */,
+				5F84F3BA5424DC5E6D0FEF35 /* ExternalAppIntegrationService.swift in Sources */,
+				F21714EF6E02EFEB5361DC96 /* GuardianNetworkView.swift in Sources */,
+				BEF31CB540680DC1798206DD /* GuardianSyncManager.swift in Sources */,
+				C545C593A8FCAA042FD46BA0 /* HomeDashboardView.swift in Sources */,
+				CC4F7CA9FAB68134067E7F2C /* LocationService.swift in Sources */,
+				AF3E393B14EDBA037E1E0EE8 /* MainTabView.swift in Sources */,
+				2FFA586FD39FE5DE5CE83B99 /* MapAnnotations.swift in Sources */,
+				B5B0CE4CE85D775EFA70EFA5 /* MapNavigationService.swift in Sources */,
+				0163FB8CD2E2381346DA990A /* NetworkManager.swift in Sources */,
+				3D6466A3738A1255460A60A6 /* OfflineRiskZonesCache.swift in Sources */,
+				4FEC8CD43C4823336459BAF0 /* PrivacyConsentManager.swift in Sources */,
+				FB93547A42228BDE02635080 /* ProfileView.swift in Sources */,
+				2121B15257676860D8AC3112 /* QuickActionCard.swift in Sources */,
+				D18EA811AC457892125CDB67 /* ReportCard.swift in Sources */,
+				3DEACCB29777F3ED4BCE993B /* ReportingService.swift in Sources */,
+				C13AACF7A802B9E5EA36848B /* ReportingView.swift in Sources */,
+				23479418AC48D66391D4AC14 /* RouteDeviationMonitor.swift in Sources */,
+				C7BB1195A26617C9F6157F08 /* RouteSafetyAnalyzer.swift in Sources */,
+				1452BE35B911E5B28E0D8220 /* SOSButton.swift in Sources */,
+				C234E94FE3891FBB3F51A252 /* SafeNavigationView.swift in Sources */,
+				536CC2F4DB6BB763FC42EA53 /* SafetyHeatmapView.swift in Sources */,
+				5663921A8C475341DB6401E0 /* SafetyMetricCard.swift in Sources */,
+				CD4367D09B4D74183FF27958 /* SafetyPredictionEngine.swift in Sources */,
+				119572D0703767D20D2E2B4D /* SafetyPredictionService.swift in Sources */,
+				1867DF413B08F47842975315 /* SafetyScoreCard.swift in Sources */,
+				5D7E19853D588D7B0FE36AF7 /* SplashView.swift in Sources */,
+				E6E7B9E656B18970EF745692 /* StatusRow.swift in Sources */,
+				EE5E5DB6DEDE66C46F0192B9 /* Theme.swift in Sources */,
+				3F205B837C5C12C4E127D237 /* TripSharingView.swift in Sources */,
+				FC2E8D3289D19E1888737463 /* VoiceGuardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9B5B6FACA69E63FB9F5F5A1B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C7B62F00EB0C05A45E0EE260 /* AEGISWidgetExtension */;
+			targetProxy = 12E2880CA83AA358EB83D71F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		103E74819E13772CFDC945ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				DEVELOPMENT_TEAM = 5KDGWFU93T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AEGISWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app.widget";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D0D0F2DA88374F2F494EC91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				DEVELOPMENT_TEAM = 5KDGWFU93T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AEGISWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app.widget";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5D0E4D859ADF749E8E02BF0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 5KDGWFU93T;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "SAFEX uses the camera to record evidence during emergencies.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "SAFEX needs continuous location access to monitor your safety during trips.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SAFEX needs your location to provide safety scores and navigation.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SAFEX uses the microphone to detect distress signals and record evidence.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio location fetch";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A3EDEFF0C9691962C35739EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SAFEX";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_DRIVERKIT = NO;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A79016B5996B6CE3BCE3ED33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 5KDGWFU93T;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "SAFEX uses the camera to record evidence during emergencies.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "SAFEX needs continuous location access to monitor your safety during trips.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SAFEX needs your location to provide safety scores and navigation.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SAFEX uses the microphone to detect distress signals and record evidence.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio location fetch";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F5FCB5CDEF7C55633C3FB022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SAFEX";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_DRIVERKIT = NO;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		178E3243C89F72A240499C01 /* Build configuration list for PBXProject "AEGISAIApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5FCB5CDEF7C55633C3FB022 /* Debug */,
+				A3EDEFF0C9691962C35739EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2179E020F66FDB185A2E0E5C /* Build configuration list for PBXNativeTarget "AEGISWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				103E74819E13772CFDC945ED /* Debug */,
+				3D0D0F2DA88374F2F494EC91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		319212E1BD4D2E6FB22792B3 /* Build configuration list for PBXNativeTarget "AEGISAIApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A79016B5996B6CE3BCE3ED33 /* Debug */,
+				5D0E4D859ADF749E8E02BF0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 96C3DB12CEF2299C5D238449 /* Project object */;
+}
