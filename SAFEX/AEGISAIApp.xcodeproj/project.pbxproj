@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 63;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,10 +11,8 @@
 		06F467BF27A586F903899D62 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC9E2645E4B6B08B5FE552B /* Extensions.swift */; };
 		119572D0703767D20D2E2B4D /* SafetyPredictionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD19443A143F5DCB4D450F2 /* SafetyPredictionService.swift */; };
 		1452BE35B911E5B28E0D8220 /* SOSButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67F03A1375E6028F24B979E /* SOSButton.swift */; };
-		1496B04E55CE66B01D86D974 /* AEGISWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D15CE29794905C17DE5C294 /* AEGISWidget.swift */; };
 		1867DF413B08F47842975315 /* SafetyScoreCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DB9338E4B7BE66FB94DC57 /* SafetyScoreCard.swift */; };
 		2121B15257676860D8AC3112 /* QuickActionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CA5567E9F001463AC7A4E38 /* QuickActionCard.swift */; };
-		232A159B5DF8A27657640D75 /* AEGISWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		23479418AC48D66391D4AC14 /* RouteDeviationMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA2D21FBAF9F602C41F63C8 /* RouteDeviationMonitor.swift */; };
 		270A80425B5D246DAC76F820 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B487E6C8BFEF0F18C780D9B1 /* Constants.swift */; };
 		2FBDC2985B95F573FAA8D50B /* DistressDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 035CD6EB9FA8F426D7063036 /* DistressDetectionService.swift */; };
@@ -59,40 +57,13 @@
 		FD0D758F78D17C41267CDD75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B8254F085AA034C72DE0264 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		12E2880CA83AA358EB83D71F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 96C3DB12CEF2299C5D238449 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C7B62F00EB0C05A45E0EE260;
-			remoteInfo = AEGISWidgetExtension;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		AB2EA5366A66CDC672FA57D3 /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				232A159B5DF8A27657640D75 /* AEGISWidgetExtension.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
 		00B324FE37078F31DAB47E1F /* EvidenceLockerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvidenceLockerView.swift; sourceTree = "<group>"; };
 		035CD6EB9FA8F426D7063036 /* DistressDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistressDetectionService.swift; sourceTree = "<group>"; };
 		0863DE6F7A56EAC3258D9A02 /* SafetyPredictionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyPredictionEngine.swift; sourceTree = "<group>"; };
-		0C85A7663213B04EDEEC4344 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		0EB4A2D6781BBD54A514B33A /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
 		116B0654B586958DDA2A0B98 /* AnomalyDetectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnomalyDetectionEngine.swift; sourceTree = "<group>"; };
-		1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AEGISWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		1B40DE3CC1263765AF672303 /* StatusRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusRow.swift; sourceTree = "<group>"; };
-		1D15CE29794905C17DE5C294 /* AEGISWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AEGISWidget.swift; sourceTree = "<group>"; };
 		22AFE16E224DB7CB50802B4A /* ReportingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportingService.swift; sourceTree = "<group>"; };
 		236464BE185BCB52B300F45B /* OfflineRiskZonesCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineRiskZonesCache.swift; sourceTree = "<group>"; };
 		261277D16D36DAE7B90C41BE /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationService.swift; sourceTree = "<group>"; };
@@ -107,6 +78,7 @@
 		557CFC6D5B0E151316CDA37A /* EmergencyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyService.swift; sourceTree = "<group>"; };
 		60475551E2AFDD3DE6074A0B /* EncryptedStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptedStorage.swift; sourceTree = "<group>"; };
 		64213435FC1E60029350B861 /* ReportCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportCard.swift; sourceTree = "<group>"; };
+		6A39A2E4506CB43F1AD5992B /* AEGISAIApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AEGISAIApp.entitlements; sourceTree = "<group>"; };
 		74A18965F95799A9BD138123 /* AEGISAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AEGISAIApp.swift; sourceTree = "<group>"; };
 		774E03A2D88411E9700CBBA1 /* PrivacyConsentManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyConsentManager.swift; sourceTree = "<group>"; };
 		77C028EE37B99DA681332A43 /* ExternalAppIntegrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalAppIntegrationService.swift; sourceTree = "<group>"; };
@@ -130,7 +102,7 @@
 		DAC4C29561923CEA580747C3 /* SafetyMetricCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyMetricCard.swift; sourceTree = "<group>"; };
 		DBA2D21FBAF9F602C41F63C8 /* RouteDeviationMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteDeviationMonitor.swift; sourceTree = "<group>"; };
 		DD78A2EC7A08537E1AA6729B /* AIAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAnalysisView.swift; sourceTree = "<group>"; };
-		E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AEGISAIApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AEGISAIApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E685FFD4C503080C806999E6 /* RouteSafetyAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteSafetyAnalyzer.swift; sourceTree = "<group>"; };
 		E8DF22C1C17FD27BBD49663A /* TripSharingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSharingView.swift; sourceTree = "<group>"; };
 		EDC874042C38A5A85145F614 /* AdaptiveETAManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveETAManager.swift; sourceTree = "<group>"; };
@@ -170,19 +142,9 @@
 		29164DA279D8CA560138C8AE = {
 			isa = PBXGroup;
 			children = (
-				317F8610B9E902448B6A6169 /* AEGISWidget */,
 				BE07FDC2A9C8820D7F4526FA /* Sources */,
 				A2F78C2A47545F458FE0FF56 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		317F8610B9E902448B6A6169 /* AEGISWidget */ = {
-			isa = PBXGroup;
-			children = (
-				1D15CE29794905C17DE5C294 /* AEGISWidget.swift */,
-				0C85A7663213B04EDEEC4344 /* Info.plist */,
-			);
-			path = AEGISWidget;
 			sourceTree = "<group>";
 		};
 		31DE3E5ABBDA096B15158F53 /* SafetyHeatmap */ = {
@@ -316,7 +278,6 @@
 			isa = PBXGroup;
 			children = (
 				E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */,
-				1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -370,6 +331,7 @@
 				CE63319D6A65F68F1E901FF9 /* Features */,
 				13E233CC8D2F2A332E8EC802 /* Resources */,
 				4D4464607E13348F8D76AAFE /* Services */,
+				6A39A2E4506CB43F1AD5992B /* AEGISAIApp.entitlements */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -446,12 +408,10 @@
 			buildPhases = (
 				C33515F6C57AE9DFDDB20BD0 /* Sources */,
 				4DCC4FA074385EC134B29CEF /* Resources */,
-				AB2EA5366A66CDC672FA57D3 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				9B5B6FACA69E63FB9F5F5A1B /* PBXTargetDependency */,
 			);
 			name = AEGISAIApp;
 			packageProductDependencies = (
@@ -460,23 +420,6 @@
 			productReference = E3A9759F1DE208BFE4864C4E /* AEGISAIApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		C7B62F00EB0C05A45E0EE260 /* AEGISWidgetExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 2179E020F66FDB185A2E0E5C /* Build configuration list for PBXNativeTarget "AEGISWidgetExtension" */;
-			buildPhases = (
-				6F25B92A2043903729535EBA /* Sources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = AEGISWidgetExtension;
-			packageProductDependencies = (
-			);
-			productName = AEGISWidgetExtension;
-			productReference = 1695FAB90377F1EBB6CC905F /* AEGISWidgetExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -484,7 +427,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 2620;
+				LastUpgradeCheck = 1500;
 			};
 			buildConfigurationList = 178E3243C89F72A240499C01 /* Build configuration list for PBXProject "AEGISAIApp" */;
 			compatibilityVersion = "Xcode 14.0";
@@ -496,11 +439,11 @@
 			);
 			mainGroup = 29164DA279D8CA560138C8AE;
 			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				95249AFB495C59924E605D3B /* AEGISAIApp */,
-				C7B62F00EB0C05A45E0EE260 /* AEGISWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -517,14 +460,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		6F25B92A2043903729535EBA /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				1496B04E55CE66B01D86D974 /* AEGISWidget.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		C33515F6C57AE9DFDDB20BD0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -581,64 +516,13 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXTargetDependency section */
-		9B5B6FACA69E63FB9F5F5A1B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = C7B62F00EB0C05A45E0EE260 /* AEGISWidgetExtension */;
-			targetProxy = 12E2880CA83AA358EB83D71F /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
 /* Begin XCBuildConfiguration section */
-		103E74819E13772CFDC945ED /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				DEVELOPMENT_TEAM = 5KDGWFU93T;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = AEGISWidget/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app.widget";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		3D0D0F2DA88374F2F494EC91 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				DEVELOPMENT_TEAM = 5KDGWFU93T;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = AEGISWidget/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app.widget";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 		5D0E4D859ADF749E8E02BF0F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = 5KDGWFU93T;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_KEY_NSCameraUsageDescription = "SAFEX uses the camera to record evidence during emergencies.";
 				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "SAFEX needs continuous location access to monitor your safety during trips.";
@@ -646,7 +530,11 @@
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SAFEX uses the microphone to detect distress signals and record evidence.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UIBackgroundModes = "audio location fetch";
+				INFOPLIST_KEY_UIBackgroundModes = (
+					audio,
+					location,
+					fetch,
+				);
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -656,7 +544,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app";
+				PRODUCT_BUNDLE_IDENTIFIER = com.SAFEX.app;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -668,7 +556,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -703,7 +590,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -713,15 +599,17 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "SAFEX";
+				INFOPLIST_KEY_CFBundleDisplayName = SAFEX;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTED_PLATFORMS = (
+					iphoneos,
+					iphonesimulator,
+				);
 				SUPPORTS_DRIVERKIT = NO;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -737,7 +625,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = 5KDGWFU93T;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_KEY_NSCameraUsageDescription = "SAFEX uses the camera to record evidence during emergencies.";
 				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "SAFEX needs continuous location access to monitor your safety during trips.";
@@ -745,7 +632,11 @@
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SAFEX uses the microphone to detect distress signals and record evidence.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UIBackgroundModes = "audio location fetch";
+				INFOPLIST_KEY_UIBackgroundModes = (
+					audio,
+					location,
+					fetch,
+				);
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -755,7 +646,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.SAFEX.app";
+				PRODUCT_BUNDLE_IDENTIFIER = com.SAFEX.app;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -767,7 +658,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -802,7 +692,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -818,7 +707,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "SAFEX";
+				INFOPLIST_KEY_CFBundleDisplayName = SAFEX;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
@@ -826,8 +715,10 @@
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTED_PLATFORMS = (
+					iphoneos,
+					iphonesimulator,
+				);
 				SUPPORTS_DRIVERKIT = NO;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
@@ -845,15 +736,6 @@
 			buildConfigurations = (
 				F5FCB5CDEF7C55633C3FB022 /* Debug */,
 				A3EDEFF0C9691962C35739EA /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
-		};
-		2179E020F66FDB185A2E0E5C /* Build configuration list for PBXNativeTarget "AEGISWidgetExtension" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				103E74819E13772CFDC945ED /* Debug */,
-				3D0D0F2DA88374F2F494EC91 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

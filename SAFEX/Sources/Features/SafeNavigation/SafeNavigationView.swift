@@ -440,12 +440,9 @@ struct SafeNavigationView: View {
                 .ignoresSafeArea()
             } else {
                 // Use SwiftUI Map when no route
-                let positionBinding = Binding<MapCameraPosition>(
-                    get: { .region(viewModel.mapRegion) },
-                    set: { if let region = $0.region { viewModel.mapRegion = region } }
-                )
+                @State var cameraPosition: MapCameraPosition = .region(viewModel.mapRegion)
                 
-                Map(position: positionBinding) {
+                Map(position: $cameraPosition) {
                     ForEach(viewModel.safetyAnnotations) { annotation in
                         Annotation(annotation.title, coordinate: annotation.coordinate) {
                             switch annotation.type {
@@ -461,6 +458,11 @@ struct SafeNavigationView: View {
                 }
                 .colorScheme(.dark)
                 .ignoresSafeArea()
+                .onChange(of: viewModel.mapRegion) { oldValue, newValue in
+                    withAnimation {
+                        cameraPosition = .region(newValue)
+                    }
+                }
             }
             
             // Overlay UI
@@ -1099,7 +1101,7 @@ struct TransportModePickerPage: View {
                         )
                         .cornerRadius(AEGISRadius.large)
                         .opacity(selected == nil ? 0.4 : 1.0)
-                        .shadow(color: selected != nil ? (selected!.color.opacity(0.3)) : .clear, radius: 10, y: 4)
+                        .shadow(color: selected?.color.opacity(0.3) ?? .clear, radius: 10, y: 4)
                     }
                     .disabled(selected == nil)
                     
@@ -1121,5 +1123,14 @@ struct TransportModePickerPage: View {
             }
             withAnimation { appeared = true }
         }
+    }
+}
+
+extension MKCoordinateRegion: Equatable {
+    public static func == (lhs: MKCoordinateRegion, rhs: MKCoordinateRegion) -> Bool {
+        return lhs.center.latitude == rhs.center.latitude &&
+            lhs.center.longitude == rhs.center.longitude &&
+            lhs.span.latitudeDelta == rhs.span.latitudeDelta &&
+            lhs.span.longitudeDelta == rhs.span.longitudeDelta
     }
 }

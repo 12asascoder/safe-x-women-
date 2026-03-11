@@ -51,26 +51,3 @@ targets:
         SWIFT_EMIT_LOC_STRINGS: YES
         ENABLE_PREVIEWS: YES
         SKIP_INSTALL: NO
-    dependencies:
-      - target: AEGISWidgetExtension
-
-  AEGISWidgetExtension:
-    type: app-extension
-    platform: iOS
-    deploymentTarget: "17.0"
-    sources:
-      - path: AEGISWidget
-        type: group
-    info:
-      path: AEGISWidget/Info.plist
-      properties:
-        CFBundleDisplayName: "AEGIS Widget"
-        NSExtension:
-          NSExtensionPointIdentifier: com.apple.widgetkit-extension
-    settings:
-      base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.SAFEX.app.widget
-        SKIP_INSTALL: YES
-        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
-        SWIFT_EMIT_LOC_STRINGS: YES
-        GENERATE_INFOPLIST_FILE: NO

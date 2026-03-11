@@ -44,7 +44,14 @@ class LocationService: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     
     func startAdaptiveTracking() {
-        locationManager.allowsBackgroundLocationUpdates = true
+        // allowsBackgroundLocationUpdates may ONLY be set to true when
+        // the user has granted 'Always' authorization — otherwise CoreLocation
+        // throws a fatal NSInternalInconsistencyException.
+        if locationManager.authorizationStatus == .authorizedAlways {
+            locationManager.allowsBackgroundLocationUpdates = true
+        } else {
+            locationManager.allowsBackgroundLocationUpdates = false
+        }
         locationManager.pausesLocationUpdatesAutomatically = true
         locationManager.distanceFilter = 50 // 50 meters
         locationManager.stopUpdatingLocation()
@@ -54,7 +61,12 @@ class LocationService: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     
     func startHighPrecisionTracking() {
-        locationManager.allowsBackgroundLocationUpdates = true
+        // Same guard: background updates require 'Always' authorization
+        if locationManager.authorizationStatus == .authorizedAlways {
+            locationManager.allowsBackgroundLocationUpdates = true
+        } else {
+            locationManager.allowsBackgroundLocationUpdates = false
+        }
         locationManager.pausesLocationUpdatesAutomatically = false
         locationManager.distanceFilter = 5 // 5 meters
         locationManager.startUpdatingLocation()
@@ -89,7 +101,9 @@ class LocationService: NSObject, ObservableObject, CLLocationManagerDelegate {
         
         switch manager.authorizationStatus {
         case .authorizedWhenInUse, .authorizedAlways:
-            startTracking()
+            if !isTracking {
+                startTracking()
+            }
         case .denied, .restricted:
             stopTracking()
         default:
